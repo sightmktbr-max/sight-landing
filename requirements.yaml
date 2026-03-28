@@ -1,0 +1,11 @@
+packages:
+  "framer-motion": "For smooth, luxury-feeling scroll animations and elegant reveals"
+  "lucide-react": "For crisp, minimal SVG icons"
+
+images:
+  - path: "artifacts/sight-landing/public/images/dashboard-mockup.png"
+    description: "Ultra-minimalist dark mode user interface dashboard showing abstract charts, structured data grids, and wireframes. Glowing subtle white and silver accents, sleek luxury design, frosted glassmorphism, pure black background, high-end professional digital product aesthetic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/sight-landing/public/images/ana-rocha.png"
+    description: "Professional cinematic headshot of an elegant woman in her early 30s, dark minimalist studio background, subtle rim lighting, wearing a stylish tailored black blazer, looking confidently at camera, luxury consulting aesthetic, deep contrast."
+    aspect_ratio: "1:1"
